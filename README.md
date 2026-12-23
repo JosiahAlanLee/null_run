@@ -24,6 +24,12 @@ Creature art (sprites, sprite banks, models) is unfinished and is not in this re
 and the Freedoom IWAD are not included: get Freedoom from <https://freedoom.github.io/>, and UZDoom
 from its project. The engine fork lives in its own repository.
 
+## Shareable seeded runs
+
+Create and reproduce checksummed `NR1` run codes bound to the exact generator and
+chunk-library hashes. See [the run-code guide](tools/levelgen/RUN_CODES.md) for
+creation, compatibility checks, validated JSON export, format limits, and tests.
+
 ## Licence
 
 Josiah's original code and text: GPL-3.0 (see `LICENSE`). Third-party parts keep their own licences;
