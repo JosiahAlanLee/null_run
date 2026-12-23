@@ -69,13 +69,15 @@ import heapq
 import json
 import math
 import time
+from pathlib import Path
 from collections import Counter, defaultdict, deque
 from dataclasses import dataclass, field
 from typing import Dict, FrozenSet, List, Optional, Set, Tuple
 import numpy as np
 
-LIB_PATH = "/home/echevarian/dev/shared/deepseek/nullrun-cistern-chunks-20261102/chunk_library.json"
-RAW_LIB = json.load(open(LIB_PATH))
+LIB_PATH = Path(__file__).resolve().parent / "chunks" / "chunk_library.json"
+with LIB_PATH.open(encoding="utf-8") as library_file:
+    RAW_LIB = json.load(library_file)
 TPLS: Dict[str, dict] = {t["id"]: t for t in RAW_LIB["templates"]}
 TPL_LIST: List[dict] = RAW_LIB["templates"]
 
